@@ -1,14 +1,12 @@
 import {useContext} from "react";
 import { UserAuthContext } from "../../context/userAuthProvider/UserAuthProvider";
-
+import { SignOutButton } from "@clerk/clerk-react";
 
 function ProfileDropdown(){
 
     const {logUserOut} = useContext(UserAuthContext);
 
-    function handleUserLogOut(){
-        logUserOut();
-    }
+    
 
     return(
         <>
@@ -16,7 +14,7 @@ function ProfileDropdown(){
                 <p className="mb-5">Signed in as Lewis</p>
                 <div>
                     <p className="cursor-pointer">Profile</p>
-                    <p onClick={handleUserLogOut} className="cursor-pointer">Logout</p>
+                    <SignOutButton />
                 </div>
             </div>
         </>

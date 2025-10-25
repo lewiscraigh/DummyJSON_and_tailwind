@@ -9,7 +9,13 @@ function Dashboard(){
 
     //Move onto next stage (react router or clerk)
 
-    const userInfo = JSON.parse(localStorage.getItem("userInfo"));
+    const userInfo = {
+        username: "lewisthebest",
+        email: "lewisnumber1@gmail.com",
+        firstName: "Lewis",
+        lastName: "Hayler",
+        gender: "Male",
+    }
 
 
     return(
